@@ -1,5 +1,13 @@
 # Notes on reviewing commits for a release
 
+Run the following command to save commit logs to a file in chronological order:
+```
+git log --reverse OLD_SHA..NEW_SHA > changes
+```
+
+Open that file and go through the commit messages to see what's broken.  Maybe there's a better commit to release other than the latest.
+
+
 ### Getting the list of commits:
 
 ```
@@ -9,8 +17,6 @@ git rev-list --reverse OLD_SHA..NEW_SHA
 
 ### Show all commit messages between hashes
 ```
-# add --reverse to get the commits in chronological order
-git log --reverse OLD_SHA..NEW_SHA 
 ```
 
 Get a full diff between revisions and check for changes to "pub things".
