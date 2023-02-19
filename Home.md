@@ -10,7 +10,7 @@ git rev-list --reverse OLD_SHA..NEW_SHA
 ### Show all commit messages between hashes
 ```
 # add --reverse to get the commits in chronological order
-git log OLD_SHA..NEW_SHA 
+git log --reverse OLD_SHA..NEW_SHA 
 ```
 
 Get a full diff between revisions and check for changes to "pub things".
