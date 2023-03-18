@@ -1,3 +1,6 @@
+* Get the latest version from ziglang.org/download
+* Inside the zig repo, run `git checkout SHA -b next-release`
+
 # Notes on reviewing commits for a release
 
 Run the following command to save commit logs to a file in chronological order:
