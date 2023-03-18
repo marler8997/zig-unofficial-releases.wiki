@@ -15,10 +15,6 @@ Open that file and go through the commit messages to see what's broken.  Documen
 git rev-list --reverse OLD_SHA..NEW_SHA 
 ```
 
-### Show all commit messages between hashes
-```
-```
-
 Get a full diff between revisions and check for changes to "pub things".
 
 ```
