@@ -1,4 +1,4 @@
-* Get the latest version from ziglang.org/download
+* Get the latest version from ziglang.org/download (`zigup master && zig version` works)
 * Inside the zig repo, run `git checkout SHA -b next-release`
 
 # Notes on reviewing commits for a release
