@@ -5,8 +5,10 @@
 
 Run the following command to save commit logs to a file in chronological order:
 ```
-git log --reverse OLD_SHA..NEW_SHA > changes
+git log --stat --reverse OLD_SHA..NEW_SHA > changes
 ```
+
+> --stat adds the "files changed" summary
 
 Open that file and go through the commit messages to see what's broken.  Document that for the release notes.  Maybe there's a better commit to release other than the latest.
 
