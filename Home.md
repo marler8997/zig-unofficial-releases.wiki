@@ -18,7 +18,7 @@ Binaries are only available from ziglang.org temporarily.  Bazel provides more p
 
 * Open https://github.com/bazelbuild/bazel/issues/new/choose
 * Select "Mirror request"
-* Title the issue "zig <version>" for consistency
+* Title the issue "zig VERSION" for consistency
 * Enter URLs, like in https://github.com/bazelbuild/bazel/issues/17635
 * Wait a "business hour" (AFAIK someone oncall at Google gets a low-urgency notification) for the artifacts to be mirrored
 
